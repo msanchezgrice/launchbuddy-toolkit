@@ -20,7 +20,7 @@ Resolve private state before acting:
 
 For a combined public-site audit, call `audit_my_launch` with the URL and the user's selected checks. Preserve its native fix packs, show separate scores and unavailable checks, and use the matching resources for one scoped next action. After the change is live, call `verify_launch_audit` with the original audit. Use `search_launch_resources` and `get_launch_resource` for additional guides, skills, and Swarm channels. Channel entries are leads, not submission or publication proof.
 
-The current skills packet is available at https://launchbuddy.com/skills and includes signup proof, first-user feedback, distribution, creative, and support recipes. Do not install the unrelated npm package named `agentready`.
+The current skills packet is available at https://launchbuddy.ai/skills and includes signup proof, first-user feedback, distribution, creative, and support recipes. Do not install the unrelated npm package named `agentready`.
 
 ## Route the request
 
