@@ -22,7 +22,7 @@ jobs:
           tar -xzf publisher.tar.gz mcp-publisher
       - name: Validate LaunchBuddy record
         run: |
-          python3 -c "import json; s=json.load(open('server.json')); assert s['name']=='io.github.msanchezgrice/launchbuddy'; assert s['remotes']==[{'type':'streamable-http','url':'https://launchbuddy.com/api/mcp'}]"
+          python3 -c "import json; s=json.load(open('server.json')); assert s['name']=='io.github.msanchezgrice/launchbuddy'; assert s['remotes']==[{'type':'streamable-http','url':'https://launchbuddy.ai/api/mcp'}]"
           ./mcp-publisher validate server.json
       - name: Sign in with GitHub identity
         run: ./mcp-publisher login github-oidc
