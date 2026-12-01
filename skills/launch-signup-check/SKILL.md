@@ -11,4 +11,4 @@ Trigger analytics and the founder notification only after a successful stored si
 
 Verify separately: signup persisted; expected event is visible; notification accepted by the provider; message received in the test inbox; QA traffic identified; retry handling and failures observed. Do not call a script tag or HTTP 200 proof of delivery.
 
-Return the implementation and an evidence card with result, source, time, and remaining unknowns for each check. Remove test records only within the user's cleanup authorization. Reference: https://launchbuddy.com/blog/day-two-launch-dashboard-for-mvp.
+Return the implementation and an evidence card with result, source, time, and remaining unknowns for each check. Remove test records only within the user's cleanup authorization. Reference: https://launchbuddy.ai/blog/day-two-launch-dashboard-for-mvp.
