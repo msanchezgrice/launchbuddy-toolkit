@@ -13,4 +13,4 @@ If public-source research is requested, return dated primary links and distingui
 
 Draft a respectful invitation for review. Send only when the user's instruction authorizes messaging and the recipients are clear. Use consented notes to record audience fit, behavior, contradiction, and next decision. End with one test of the biggest uncertainty.
 
-Reference: https://launchbuddy.com/blog/ai-agents-for-customer-discovery.
+Reference: https://launchbuddy.ai/blog/ai-agents-for-customer-discovery.
