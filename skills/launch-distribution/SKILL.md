@@ -13,4 +13,4 @@ Prepare accurate product name, URL, category, tagline, description, screenshots,
 
 Follow the user's actual submission authorization. Record prepared, submitted, under review, accepted, published, and verified live separately, with receipts. Uncertain outcomes require checking the destination before a retry. Publication alone does not prove traffic or customers.
 
-Reference: https://launchbuddy.com/sites and https://launchbuddy.com/blog/zero-to-first-100-users-a-distribution-playbook-for-vibe-coded-products.
+Reference: https://launchbuddy.ai/sites and https://launchbuddy.ai/blog/zero-to-first-100-users-a-distribution-playbook-for-vibe-coded-products.
