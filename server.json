@@ -3,7 +3,7 @@
   "name": "io.github.msanchezgrice/launchbuddy",
   "title": "LaunchBuddy: Builder Tools and Launch Audits",
   "description": "Find builder resources, plan your next test, and audit public-site launch readiness.",
-  "version": "0.4.0",
-  "websiteUrl": "https://launchbuddy.com/agents",
-  "remotes": [{"type": "streamable-http", "url": "https://launchbuddy.com/api/mcp"}]
+  "version": "0.4.1",
+  "websiteUrl": "https://launchbuddy.ai/agents",
+  "remotes": [{"type": "streamable-http", "url": "https://launchbuddy.ai/api/mcp"}]
 }

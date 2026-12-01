@@ -6,17 +6,19 @@ Use this guide when the person has asked you to set up LaunchBuddy. Reading a li
 
 If LaunchBuddy tools are already available, reuse them. Do not overwrite existing client settings or add a duplicate server. Confirm `search_launch_resources` and any task-specific tool are visible before promising a workflow.
 
-For a client with remote Streamable HTTP support, add `https://launchbuddy.com/api/mcp` through its documented connection flow. Public audit and resource tools require no account. Claude Code users can run:
+For a client with remote Streamable HTTP support, add `https://launchbuddy.ai/api/mcp` through its documented connection flow. Public audit and resource tools require no account. Claude Code users can run:
 
 ```sh
-claude mcp add --transport http launchbuddy https://launchbuddy.com/api/mcp
+claude mcp add --transport http launchbuddy https://launchbuddy.ai/api/mcp
 ```
 
-For a client without remote MCP, use the [web audit](https://launchbuddy.com/audit-my-launch), download its report and native JSON, and continue from that evidence. Do not claim the client can call tools until its connection works.
+For a client without remote MCP, use the [web audit](https://launchbuddy.ai/audit-my-launch), download its report and native JSON, and continue from that evidence. Do not claim the client can call tools until its connection works.
+
+If an existing LaunchBuddy connection uses the retired `.com` origin, update only that existing connection instead of adding a duplicate. For a direct connection, set `https://launchbuddy.ai/api/mcp`. For the generated CLI bridge, replace the value of its existing `--api-origin` argument with `https://launchbuddy.ai`; preserve the other arguments and client settings. Older Codex installs may retain their stored origin even when the installer is rerun. Restart the affected client and confirm discovery. Verify private access separately; if the bridge asks to reconnect, use the normal browser-approved sign-in flow.
 
 ## 2. Load the task instructions
 
-Use the `audit-my-launch` folder in this repository, or download the [skills packet](https://launchbuddy.com/downloads/audit-my-launch-skills.zip). Review it and copy only selected skill folders to the directory documented by the person's client. Keep accompanying reference files. Do not edit global approval policies, enable blanket auto-approval, or change unrelated servers.
+Use the `audit-my-launch` folder in this repository, or download the [skills packet](https://launchbuddy.ai/downloads/audit-my-launch-skills.zip). Review it and copy only selected skill folders to the directory documented by the person's client. Keep accompanying reference files. Do not edit global approval policies, enable blanket auto-approval, or change unrelated servers.
 
 The published LaunchBuddy installer is `npx getlaunchbuddy install --all`. It installs the router skill and bridge for Claude, Codex and Cursor and changes all three client configurations. Explain that scope before using it; prefer the selected skill and direct remote connection when that is sufficient. Installing the router is distinct from installing every focused recipe in this repository.
 

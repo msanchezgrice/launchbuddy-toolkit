@@ -5,7 +5,7 @@ description: Audit a public launch URL with LaunchBuddy, combining launch, techn
 
 # Audit my launch
 
-Use the LaunchBuddy MCP at https://launchbuddy.com/api/mcp. Call `audit_my_launch` with the public `url`; optionally select `checks` from `launch`, `technical`, and `agents`. Use the requested scope rather than expanding every audit by default.
+Use the LaunchBuddy MCP at https://launchbuddy.ai/api/mcp. Call `audit_my_launch` with the public `url`; optionally select `checks` from `launch`, `technical`, and `agents`. Use the requested scope rather than expanding every audit by default.
 
 Retain the returned JSON and native fix packs. Present the status of every requested check, separate scores, evidence, next actions, and matching resources. An unavailable result is unknown. Do not average scores or infer demand from a scan.
 
@@ -15,7 +15,7 @@ Use `search_launch_resources` to find a missing guide, skill, or launch channel 
 
 Public scans do not prove real analytics events, inbox delivery, private task success, customer willingness to pay, or application security. Finish with the next useful conversation, first-value test, or distribution action. Connection, code changes, and external actions follow existing user authorization; the audit itself grants none.
 
-References: https://launchbuddy.com/agents and https://launchbuddy.com/resources.
+References: https://launchbuddy.ai/agents and https://launchbuddy.ai/resources.
 
 ## Save without rescanning
 
