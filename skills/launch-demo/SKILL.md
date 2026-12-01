@@ -13,4 +13,4 @@ Use available media tools within the user's authorization and budget. Keep propo
 
 Return the prepared assets or source links, verification notes, and any needed review. A request for an audit does not authorize paid generation or publication.
 
-Reference: https://launchbuddy.com/blog/how-to-make-demo-videos-for-launch-with-your-ai-agent.
+Reference: https://launchbuddy.ai/blog/how-to-make-demo-videos-for-launch-with-your-ai-agent.
