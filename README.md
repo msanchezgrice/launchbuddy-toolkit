@@ -2,7 +2,7 @@
 
 Help a builder turn a working product into one useful launch action.
 
-Public documentation and ten portable skills for LaunchBuddy. Find practical resources, use free builder tools, or inspect a public launch gap. The service runs at [launchbuddy.com](https://launchbuddy.com); this repository contains no application backend, provider credentials, customer projects or billing implementation.
+Public documentation and ten portable skills for LaunchBuddy. Find practical resources, use free builder tools, or inspect a public launch gap. The service runs at [launchbuddy.ai](https://launchbuddy.ai); this repository contains no application backend, provider credentials, customer projects or billing implementation.
 
 ## Start with an outcome
 
@@ -10,14 +10,14 @@ Give your coding agent this request:
 
 > Use INSTALL_FOR_AGENTS.md in https://github.com/msanchezgrice/launchbuddy-toolkit. I am building [product] and need help with [problem]. Find a useful LaunchBuddy resource or tool, help me take one next step, and explain what remains uncertain.
 
-Explore [13 free builder tools](https://launchbuddy.com/tools), [guides and worksheets](https://launchbuddy.com/resources), or [run a public launch audit](https://launchbuddy.com/audit-my-launch) when a diagnostic would help.
+Explore [13 free builder tools](https://launchbuddy.ai/tools), [guides and worksheets](https://launchbuddy.ai/resources), or [run a public launch audit](https://launchbuddy.ai/audit-my-launch) when a diagnostic would help.
 
 ## Choose your access path
 
 - **Portable skills:** copy a selected directory from `skills/` into your agent's supported skills location. Start with `audit-my-launch`; other recipes are optional. A skill provides instructions; it does not itself connect an MCP server.
-- **Remote MCP:** use `https://launchbuddy.com/api/mcp` in a client that supports Streamable HTTP. [Client instructions](https://launchbuddy.com/agents).
+- **Remote MCP:** use `https://launchbuddy.ai/api/mcp` in a client that supports Streamable HTTP. [Client instructions](https://launchbuddy.ai/agents).
 - **CLI / private continuity:** the verified npm package is `getlaunchbuddy`. Its browser-approved device connection is free. [Setup guide](INSTALL_FOR_AGENTS.md).
-- **Downloads:** [skills page](https://launchbuddy.com/skills), [versioned packet manifest](https://launchbuddy.com/skills/packet.json), [ZIP](https://launchbuddy.com/downloads/audit-my-launch-skills.zip).
+- **Downloads:** [skills page](https://launchbuddy.ai/skills), [versioned packet manifest](https://launchbuddy.ai/skills/packet.json), [ZIP](https://launchbuddy.ai/downloads/audit-my-launch-skills.zip).
 
 ## Skills
 
@@ -40,7 +40,7 @@ Public diagnosis, resources and DIY recipes are free. Connect only when a specif
 
 The web and hosted skill packet is version 1.0.1. The CLI is published as [getlaunchbuddy 0.3.3](https://www.npmjs.com/package/getlaunchbuddy/v/0.3.3), including the ten skill modules. The installer adds the LaunchBuddy router and MCP bridge for Claude, Codex and Cursor; focused skills are available separately through the packet or this repository. The registry download was verified against the tested package, with isolated installation/reinstallation checks and anonymous live MCP discovery for each client configuration. This does not certify native agent sessions or marketplace approval. Native OAuth expansion, setup diagnostics and broader plugin bundles are roadmap work.
 
-[Privacy and boundaries](docs/privacy.md) · [Resources and audit methods](docs/resources.md) · [Support](https://launchbuddy.com/contact)
+[Privacy and boundaries](docs/privacy.md) · [Resources and audit methods](docs/resources.md) · [Support](https://launchbuddy.ai/contact)
 
 ## Verified client resource discovery
 
